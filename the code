@@ -1,0 +1,12 @@
+import random
+
+Dice_rolliing = True
+
+while Dice_rolling :
+    print(random.randint(1,6))
+    play_again = input ("Do you want to roll again? [y/n]")
+    if play_again == "y":
+        continue
+    else :
+        print("game over ")
+        break
